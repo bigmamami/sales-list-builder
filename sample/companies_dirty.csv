@@ -1,0 +1,23 @@
+company,contact_name,email,phone,postal_code,address,website,industry
+株式会社サンプル製作所,山田 太郎,TARO.YAMADA@Example.co.jp,０９０-１２３４-５６７８,1000001,東京都千代田区丸の内1-1-1,https://www.example-seisaku.co.jp/,製造
+サンプル製作所（株）,山田太郎,taro.yamada@example.co.jp,09012345678,100-0001,東京都千代田区丸の内１－１－１,www.example-seisaku.co.jp,製造業
+有限会社あおぞら食品,佐藤 花子,hanako@aozora-foods.example.jp,+81-3-1234-5678,〒150-0001,東京都渋谷区神宮前2-2-2,https://aozora-foods.example.jp,食品
+あおぞら食品,佐藤花子,,03 1234 5678,1500001,東京都渋谷区神宮前2-2-2,,食品
+合同会社ミライ物流,鈴木 一郎,ichiro.suzuki@mirai-logi.example.com,080-9876-5432,530-0001,大阪府大阪市北区梅田3-3-3,mirai-logi.example.com,物流
+ミライ物流 LLC,鈴木一郎,ICHIRO.SUZUKI@mirai-logi.example.com,(080)9876-5432,5300001,大阪府大阪市北区梅田3-3-3,,物流
+株式会社ほくと電機,高橋 健,ken.takahashi@hokuto-denki.example.co.jp,011-234-5678,060-0001,北海道札幌市中央区北1条西4-4,https://hokuto-denki.example.co.jp,電機
+ほくと電機,高橋健,,0112345678,0600001,北海道札幌市中央区北1条西4-4,,電機
+株式会社さくら観光,田中 美咲,misaki@sakura-tour.example.jp,075-345-6789,600-8001,京都府京都市下京区四条通5-5,https://sakura-tour.example.jp,観光
+株式会社うみねこ水産,,info@umineko.example.jp,022-456-7890,980-0001,宮城県仙台市青葉区一番町6-6,,水産
+株式会社グリーンファーム,伊藤 葵,aoi@greenfarm.example.jp,,390-0001,長野県松本市中央7-7,https://greenfarm.example.jp,農業
+グリーンファーム株式会社,伊藤葵,aoi@greenfarm.example.jp,0263-12-3456,3900001,長野県松本市中央7-7,,農業
+株式会社テックブリッジ,中村 翔,sho@techbridge.example.io,050-1111-2222,460-0001,愛知県名古屋市中区栄8-8,https://techbridge.example.io,IT
+株式会社ノース建設,小林 剛,tsuyoshi@north-build.example.co.jp,0166-22-3344,070-0001,北海道旭川市宮下通9-9,,建設
+株式会社ひかり薬品,加藤 恵,megumi@hikari-pharma.example.co.jp,092-333-4455,810-0001,福岡県福岡市中央区天神10-10,https://hikari-pharma.example.co.jp,医薬
+株式会社そら不動産,渡辺 空,sora@sora-estate.example.jp,045-444-5566,220-0001,神奈川県横浜市西区北幸11-11,,不動産
+株式会社もりの家具,森 林,rin@mori-furniture.example.jp,052-555-6677,450-0001,愛知県名古屋市中村区名駅12-12,https://mori-furniture.example.jp,家具
+株式会社かぜの印刷,風間 疾, ,03-6666-7777,101-0001,東京都千代田区神田13-13,,印刷
+株式会社つきの酒店,月野 満,満@tsuki-sake.example.jp,06-7777-8888,530-0002,大阪府大阪市北区梅田14-14,https://tsuki-sake.example.jp,小売
+株式会社ほしのIT,星野 光,hikari@hoshi-it.example.com,090-8888-9999,150-0002,東京都渋谷区渋谷15-15,https://hoshi-it.example.com,IT
+ほしのIT（株）,星野光,HIKARI@hoshi-it.example.com,09088889999,1500002,東京都渋谷区渋谷15-15,,IT
+株式会社ゆきの旅館,雪野 白,shiro@yuki-ryokan.example.jp,026-999-0000,380-0001,長野県長野市南長野16-16,,宿泊

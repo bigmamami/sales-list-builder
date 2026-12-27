@@ -1,0 +1,17 @@
+company,contact_name,email,phone,postal_code,address,website,industry
+株式会社サンプル製作所,山田 太郎,taro.yamada@example.co.jp,090-1234-5678,100-0001,東京都千代田区丸の内1-1-1,www.example-seisaku.co.jp,製造
+有限会社あおぞら食品,佐藤 花子,hanako@aozora-foods.example.jp,03-1234-5678,150-0001,東京都渋谷区神宮前2-2-2,aozora-foods.example.jp,食品
+合同会社ミライ物流,鈴木 一郎,ichiro.suzuki@mirai-logi.example.com,080-9876-5432,530-0001,大阪府大阪市北区梅田3-3-3,mirai-logi.example.com,物流
+株式会社ほくと電機,高橋 健,ken.takahashi@hokuto-denki.example.co.jp,011-234-5678,060-0001,北海道札幌市中央区北1条西4-4,hokuto-denki.example.co.jp,電機
+株式会社さくら観光,田中 美咲,misaki@sakura-tour.example.jp,075-345-6789,600-8001,京都府京都市下京区四条通5-5,sakura-tour.example.jp,観光
+株式会社うみねこ水産,,info@umineko.example.jp,022-456-7890,980-0001,宮城県仙台市青葉区一番町6-6,,水産
+株式会社グリーンファーム,伊藤 葵,aoi@greenfarm.example.jp,0263-12-3456,390-0001,長野県松本市中央7-7,greenfarm.example.jp,農業
+株式会社テックブリッジ,中村 翔,sho@techbridge.example.io,050-1111-2222,460-0001,愛知県名古屋市中区栄8-8,techbridge.example.io,IT
+株式会社ノース建設,小林 剛,tsuyoshi@north-build.example.co.jp,0166-22-3344,070-0001,北海道旭川市宮下通9-9,,建設
+株式会社ひかり薬品,加藤 恵,megumi@hikari-pharma.example.co.jp,092-333-4455,810-0001,福岡県福岡市中央区天神10-10,hikari-pharma.example.co.jp,医薬
+株式会社そら不動産,渡辺 空,sora@sora-estate.example.jp,0454-44-5566,220-0001,神奈川県横浜市西区北幸11-11,,不動産
+株式会社もりの家具,森 林,rin@mori-furniture.example.jp,052-555-6677,450-0001,愛知県名古屋市中村区名駅12-12,mori-furniture.example.jp,家具
+株式会社かぜの印刷,風間 疾,,03-6666-7777,101-0001,東京都千代田区神田13-13,,印刷
+株式会社つきの酒店,月野 満,満@tsuki-sake.example.jp,06-7777-8888,530-0002,大阪府大阪市北区梅田14-14,tsuki-sake.example.jp,小売
+株式会社ほしのIT,星野 光,hikari@hoshi-it.example.com,090-8888-9999,150-0002,東京都渋谷区渋谷15-15,hoshi-it.example.com,IT
+株式会社ゆきの旅館,雪野 白,shiro@yuki-ryokan.example.jp,0269-99-0000,380-0001,長野県長野市南長野16-16,,宿泊

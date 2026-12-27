@@ -1,0 +1,7 @@
+company,contact_name,email,phone,postal_code,address,website,industry
+サンプル製作所(株),山田太郎,taro.yamada@example.co.jp,090-1234-5678,100-0001,東京都千代田区丸の内1-1-1,www.example-seisaku.co.jp,製造業
+あおぞら食品,佐藤花子,,03-1234-5678,150-0001,東京都渋谷区神宮前2-2-2,,食品
+ミライ物流 LLC,鈴木一郎,ichiro.suzuki@mirai-logi.example.com,080-9876-5432,530-0001,大阪府大阪市北区梅田3-3-3,,物流
+ほくと電機,高橋健,,011-234-5678,060-0001,北海道札幌市中央区北1条西4-4,,電機
+グリーンファーム株式会社,伊藤葵,aoi@greenfarm.example.jp,0263-12-3456,390-0001,長野県松本市中央7-7,,農業
+ほしのIT(株),星野光,hikari@hoshi-it.example.com,090-8888-9999,150-0002,東京都渋谷区渋谷15-15,,IT

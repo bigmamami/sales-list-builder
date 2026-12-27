@@ -1,0 +1,47 @@
+{
+  "input_rows": 22,
+  "output_rows": 16,
+  "duplicate_rows_removed": 6,
+  "duplicate_rate": 0.2727,
+  "missing_in_output": {
+    "company": 0,
+    "contact_name": 1,
+    "email": 1,
+    "phone": 0,
+    "postal_code": 0,
+    "address": 0,
+    "website": 5,
+    "industry": 0
+  },
+  "missing_rate_in_output": {
+    "company": 0.0,
+    "contact_name": 0.0625,
+    "email": 0.0625,
+    "phone": 0.0,
+    "postal_code": 0.0,
+    "address": 0.0,
+    "website": 0.3125,
+    "industry": 0.0
+  },
+  "invalid_phone": 0,
+  "invalid_postal_code": 0,
+  "invalid_email": 0,
+  "industries": {
+    "製造": 1,
+    "食品": 1,
+    "物流": 1,
+    "電機": 1,
+    "観光": 1,
+    "水産": 1,
+    "農業": 1,
+    "IT": 2,
+    "建設": 1,
+    "医薬": 1,
+    "不動産": 1,
+    "家具": 1,
+    "印刷": 1,
+    "小売": 1,
+    "宿泊": 1
+  },
+  "note": "Sample data is fictional. / サンプルデータは架空です。"
+}
